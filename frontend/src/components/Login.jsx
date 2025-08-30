@@ -16,7 +16,7 @@ const Login = ({ onSubmit, onSwitchMode }) => {
   const [rememberMe, setRememberMe] = useState(false)
   const [loading, setLoading] = useState(false)
   const navigate = useNavigate()
-const url = "https://task-manager-ompy.onrender.com"
+const url = '${import.meta.env.VITE_API_URL}'
 
   // Auto-login
   useEffect(() => {
